@@ -11,7 +11,7 @@ particlesJS.load('particles-js', 'particles.json', function() {
 
 /* Otherwise just put the config content (json): */
 
-particlesJS('particles-js',
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && typeof particlesJS === 'function') particlesJS('particles-js',
   
   {
     "particles": {
