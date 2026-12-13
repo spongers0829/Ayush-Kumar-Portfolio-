@@ -15,6 +15,7 @@
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <!-- navbar starts -->
 <header>
@@ -39,16 +40,17 @@
 <!-- navbar ends -->
 
 <!-- hero section starts -->
-<main>
+<main id="main-content" tabindex="-1">
 <section class="home" id="home">
-    <div id="particles-js"></div>
+    <div id="particles-js" aria-hidden="true"></div>
+    <div class="hero-inner">
 
     <div class="content">
     <h1>Hi there,<br>I'm Ayush <span>Kumar</span></h1>
-    <p>Computer Science student at SRMIST interested in embedded systems and software development.</p>
+    <p>I’m a Computer Science student at SRMIST. I build web applications and work with embedded systems.</p>
     <div class="hero-actions">
-      <a href="#projects" class="btn">View Projects</a>
-      <a href="https://drive.google.com/file/d/1tOp-DVQWb_rL-EuGNHs-urR2odUM6Rxg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn">Resume</a>
+      <a href="#projects" class="btn">View projects <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+      <a href="https://drive.google.com/file/d/1tOp-DVQWb_rL-EuGNHs-urR2odUM6Rxg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Resume <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
     </div>
     <div class="socials">
         <ul class="social-icons">
@@ -59,32 +61,36 @@
         </ul>
       </div>
     </div>
-<div class="image">
-    <img draggable="false" class="tilt" src="bitmoji%20pfp.jpeg" alt="">
-</div>
+    <div class="image">
+      <img src="bitmoji%20pfp.jpeg" alt="Illustrated avatar of Ayush Kumar" fetchpriority="high">
+    </div>
+    </div>
 </section>
 <!-- hero section ends -->
 
 <section class="projects" id="projects" aria-labelledby="projects-heading">
-  <h2 class="heading" id="projects-heading">Selected <span>Projects</span></h2>
+  <h2 class="heading" id="projects-heading"><i class="fas fa-code" aria-hidden="true"></i> Selected <span>Projects</span></h2>
   <div class="project-grid">
     <article class="project-card">
+      <span class="project-icon" aria-hidden="true"><i class="fas fa-meteor"></i></span>
       <h3>AstroAtlas</h3>
       <p>An interactive space exploration site built with Team Byters. I worked on the responsive interface and dynamic content from NASA Astronomy Picture of the Day, Wikimedia, and Spaceflight News.</p>
       <p class="project-stack">HTML · CSS · JavaScript · APIs</p>
-      <a href="https://github.com/spongers0829/ASTRO-ATLAS">AstroAtlas on GitHub</a>
+      <a href="https://github.com/spongers0829/ASTRO-ATLAS">AstroAtlas on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </article>
     <article class="project-card">
+      <span class="project-icon" aria-hidden="true"><i class="fas fa-certificate"></i></span>
       <h3>Certify AI</h3>
       <p>A career recommendation platform that parses resumes and suggests certifications. I built and tested the FastAPI backend and mapped over 500 technical skills in a MongoDB taxonomy.</p>
       <p class="project-stack">Python · FastAPI · MongoDB</p>
-      <a href="https://github.com/spongers0829/CertifyAITESTER">Certify AI on GitHub</a>
+      <a href="https://github.com/spongers0829/CertifyAITESTER">Certify AI on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </article>
     <article class="project-card">
+      <span class="project-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
       <h3>Telco Customer Churn</h3>
       <p>A machine learning project that compares logistic regression and random forest models for predicting telecom customer churn. The repository reports about 0.88 validation ROC-AUC for the random forest.</p>
       <p class="project-stack">Python · pandas · scikit-learn</p>
-      <a href="https://github.com/spongers0829/Telco-Customer-Churn">Telco Customer Churn on GitHub</a>
+      <a href="https://github.com/spongers0829/Telco-Customer-Churn">Telco Customer Churn on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
     </article>
   </div>
 </section>
@@ -92,9 +98,9 @@
 
 <!-- About Section -->
 <section class="about section" id="about">
-  <h2 class="heading"><i class="fas fa-user"></i> About <span>Me</span></h2>
+  <h2 class="heading"><i class="fas fa-user" aria-hidden="true"></i> About <span>Me</span></h2>
   <div class="about-container">
-    <div class="about-img tilt">
+    <div class="about-img">
       <img src="Ayush%20Photo2.jpeg" alt="Ayush Kumar" loading="lazy">
     </div>
     <div class="about-content about-box">
@@ -103,8 +109,8 @@
       <p>
         I'm pursuing a B.Tech in Computer Science Engineering at SRM Institute of Science and Technology, with interests in embedded systems, software development, artificial intelligence, and machine learning. I've built Arduino-based projects, developed backend APIs in Python, and deployed responsive websites with server-side forms.
       </p>
-      <p><strong style="color:#c31f2d;">Email</strong> <a href="mailto:kumarayush0829@gmail.com">kumarayush0829@gmail.com</a></p>
-      <p><strong style="color:#c31f2d;">Place</strong> : India - Chennai 603203</p>
+      <p><strong>Email</strong> <a href="mailto:kumarayush0829@gmail.com">kumarayush0829@gmail.com</a></p>
+      <p><strong>Location</strong> <span>Chennai, India · 603203</span></p>
       <a href="https://drive.google.com/file/d/1tOp-DVQWb_rL-EuGNHs-urR2odUM6Rxg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn resume-btn">Resume</a>
     </div>
   </div>
@@ -112,7 +118,7 @@
 
 <!-- Skills Section -->
 <section class="skills" id="skills">
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills <span>& Abilities</span></h2>
+  <h2 class="heading"><i class="fas fa-laptop-code" aria-hidden="true"></i> Skills <span>& Abilities</span></h2>
   <div class="skills-container">
     
     <div class="skill-box">
@@ -210,7 +216,7 @@
 <!-- Education Section -->
 
 <section class="education" id="education">
-  <h2 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h2>
+  <h2 class="heading"><i class="fas fa-graduation-cap" aria-hidden="true"></i> My <span>Education</span></h2>
   <p class="quote">Education is not the learning of facts, but the training of the mind to think.</p>
 
   <div class="edu-container">
@@ -241,7 +247,7 @@
 <!-- experience section starts -->
 <section class="experience" id="experience">
 
-  <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
+  <h2 class="heading"><i class="fas fa-briefcase" aria-hidden="true"></i> Experience </h2>
 
   <div class="timeline">
     <div class="container right">
@@ -380,7 +386,7 @@
 <!-- experience section ends -->
 
 <section class="achievements" id="achievements" aria-labelledby="achievements-heading">
-  <h2 class="heading" id="achievements-heading">Achievements</h2>
+  <h2 class="heading" id="achievements-heading"><i class="fas fa-trophy" aria-hidden="true"></i> Achievements</h2>
   <div class="project-card achievement-card">
     <h3>Foundathon 3.0 · Second Runner-Up</h3>
     <p>Placed second runner-up among more than 150 teams at Foundathon 3.0, organized by the Founders Club under SRMIST's Directorate of Entrepreneurship and Incubation in collaboration with United Nations Academic Impact.</p>
@@ -390,11 +396,11 @@
 <!-- licenses & certifications section starts -->
 <section class="certifications" id="certifications">
 
-  <h2 class="heading"><i class="fas fa-certificate"></i> Licenses & Certifications </h2>
+  <h2 class="heading"><i class="fas fa-certificate" aria-hidden="true"></i> Licenses & Certifications </h2>
 
   <div class="cert-container">
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">IBM</span>
       <h3>Web Development Fundamentals</h3>
@@ -402,7 +408,7 @@
       <a href="https://www.credly.com/badges/54918e9b-72e0-4818-b70f-8cbb097af407/linked_in_profile" target="_blank" rel="noopener noreferrer" class="btn">View Credential</a>
     </div>
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">AWS</span>
       <h3>AWS Academy Cloud Architecting</h3>
@@ -410,7 +416,7 @@
       <a href="https://www.credly.com/badges/f262b146-8f71-42e6-9d5e-f631664784b1/linked_in_profile" target="_blank" rel="noopener noreferrer" class="btn">View Credential</a>
     </div>
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">AWS</span>
       <h3>AWS Academy Cloud Foundations</h3>
@@ -419,7 +425,7 @@
     </div> 
 
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Cisco_logo.svg" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">Cisco</span>
       <h3>Cisco Introduction to IOT</h3>
@@ -427,14 +433,14 @@
       <a href="https://www.credly.com/badges/d6c34efa-144d-4a8c-95cb-53bc59f1218e/linked_in_profile" class="btn">View Credential</a>
     </div>
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <span class="image-badge" aria-hidden="true">NPTEL</span>
       <h3>Fundamentals of Object Oriented Programming</h3>
       <p>Issued by NPTEL · April, 2025</p>
       <a href="https://1drv.ms/b/c/091d36b22c45ffd9/EY1JhMWXGWBIuB4JE-8Vd-0BE0mdQwyb37I3DxseXmZN1A?e=5mx3gH" target="_blank" rel="noopener noreferrer" class="btn">View Credential</a>
     </div>
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">AWS</span>
       <h3>AWS APAC - solutions Architecture Job Simulation</h3>
@@ -442,7 +448,7 @@
       <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/pmnMSL4QiQ9JCgE3W/kkE9HyeNcw6rwCRGw_pmnMSL4QiQ9JCgE3W_LCQjDRkQDdmirznhk_1748678100003_completion_certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn">View Credential</a>
     </div>
 
-    <div class="cert-box tilt">
+    <div class="cert-box">
       <img src="https://yt3.googleusercontent.com/ytc/AIdro_kW5fV0cjUa842BUDH2cdsejByxQzaKqxUc1mnbsm1uTA=s900-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" data-image-fallback>
       <span class="image-badge" hidden aria-hidden="true">EduSkills</span>
       <h3>Cloud Virtual Internship</h3>
@@ -503,8 +509,6 @@
 <script src="particles.min.js" defer></script>
 <script src="app.js" defer></script>
 
-<!-- Vanilla Tilt -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" defer></script>
 
 
 

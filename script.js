@@ -1,3 +1,4 @@
+const header = document.querySelector('header');
 const menu = document.querySelector('#menu');
 const nav = document.querySelector('#site-nav');
 const navigationLinks = [...nav.querySelectorAll('a')];
@@ -19,9 +20,13 @@ menu.addEventListener('click', () => {
 });
 
 nav.addEventListener('click', event => {
-    if (event.target.closest('a') && mobileLayout.matches) {
-        setMenuOpen(false);
-    }
+    const link = event.target.closest('a');
+    if (!link || !mobileLayout.matches) return;
+
+    setMenuOpen(false);
+    const target = document.querySelector(link.hash);
+    target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
 });
 
 document.addEventListener('keydown', event => {
@@ -34,12 +39,15 @@ document.addEventListener('keydown', event => {
 mobileLayout.addEventListener('change', () => setMenuOpen(false));
 
 function updateActiveSection() {
-    const headerBottom = document.querySelector('header').getBoundingClientRect().bottom;
+    const headerBottom = header.getBoundingClientRect().bottom;
     let current = navSections[0];
     for (const section of navSections) {
         if (section.getBoundingClientRect().top > headerBottom + 25) break;
         current = section;
     }
+    const atPageEnd = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight;
+    if (atPageEnd) current = navSections[navSections.length - 1];
+
     navigationLinks.forEach(link => {
         const active = link.hash === '#' + current.id;
         link.classList.toggle('active', active);
@@ -61,7 +69,3 @@ document.querySelectorAll('img[data-image-fallback]').forEach(img => {
     img.addEventListener('error', showLabel);
     if (img.complete && !img.naturalWidth) showLabel();
 });
-
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.VanillaTilt) {
-    window.VanillaTilt.init(document.querySelectorAll('.tilt'), { max: 15, speed: 400 });
-}
