@@ -52,7 +52,7 @@ document.addEventListener('visibilitychange',
 
 // typed js effect
 var typed = new Typed(".typing-text", {
-    strings: ["frontend development", "backend development", "web designing", "android development", "web development"],
+    strings: ["embedded systems and IoT", "Python and backend APIs", "full-stack development", "AI and machine learning", "cloud on AWS", "real-world solutions", "winning hackathons"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
